@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Masaharu Watanabe
+# SPDX-License-Identifier: BSD-3-Clause
 import math
 
 from nav_msgs.msg import Odometry

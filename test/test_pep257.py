@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Masaharu Watanabe
+# SPDX-License-Identifier: BSD-3-Clause
 # Copyright 2015 Open Source Robotics Foundation, Inc.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

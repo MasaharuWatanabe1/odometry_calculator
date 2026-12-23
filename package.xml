@@ -4,7 +4,7 @@
   <name>odometry_calculator</name>
   <version>0.0.0</version>
   <description>Differential drive robot odometry calculator</description>
-  <maintainer email="s25c1131lz@chibatech.ac.jp">wakasa</maintainer>
+  <maintainer email="s25c1131lz@chibatech.ac.jp">Masaharu Watanabe</maintainer>
   <license>BSD-3-Clause</license>
 
   <depend>rclpy</depend>
