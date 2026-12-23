@@ -23,13 +23,21 @@ ROS 2 Jazzyを使用した、差動二輪ロボットのオドメトリ計算パ
 
 ```text
 odometry_calculator/
+├── .github/
+│   └── workflows/
+│       └── ros2-ci.yml
 ├── odometry_calculator/
 │   ├── __init__.py
 │   └── odometry_node.py
 ├── resource/
 │   └── odometry_calculator
 ├── test/
+│   ├── test_copyright.py
+│   ├── test_flake8.py
+│   └── test_pep257.py
+├── .gitignore
 ├── LICENSE
+├── README.md
 ├── package.xml
 ├── setup.cfg
 └── setup.py
@@ -167,21 +175,21 @@ $$
 
 | 記号 | 意味 |
 |---|---|
-| \(r\) | タイヤ半径 [m] |
-| \(N\) | タイヤ1回転あたりのエンコーダカウント数 |
-| \(L\) | 左右タイヤ間隔 [m] |
-| \(\Delta n_L\) | 左車輪のエンコーダカウント変化量 |
-| \(\Delta n_R\) | 右車輪のエンコーダカウント変化量 |
-| \(d\) | 1カウントあたりの移動距離 [m] |
-| \(d_L\) | 左車輪の移動距離 [m] |
-| \(d_R\) | 右車輪の移動距離 [m] |
-| \(\Delta s\) | ロボットの並進移動量 [m] |
-| \(\Delta\theta\) | ロボットの回転角度 [rad] |
-| \(\Delta t\) | 経過時間 [s] |
-| \(x,y\) | ロボットの位置 [m] |
-| \(\theta\) | ロボットの向き [rad] |
-| \(v\) | 並進速度 [m/s] |
-| \(\omega\) | 角速度 [rad/s] |
+| $r$ | タイヤ半径 [m] |
+| $N$ | タイヤ1回転あたりのエンコーダカウント数 |
+| $L$ | 左右タイヤ間隔 [m] |
+| $\Delta n_L$ | 左車輪のエンコーダカウント変化量 |
+| $\Delta n_R$ | 右車輪のエンコーダカウント変化量 |
+| $d$ | 1カウントあたりの移動距離 [m] |
+| $d_L$ | 左車輪の移動距離 [m] |
+| $d_R$ | 右車輪の移動距離 [m] |
+| $\Delta s$ | ロボットの並進移動量 [m] |
+| $\Delta \theta$ | ロボットの回転角度 [rad] |
+| $\Delta t$ | 経過時間 [s] |
+| $(x,y)$ | ロボットの位置 [m] |
+| $\theta$ | ロボットの向き [rad] |
+| $v$ | 並進速度 [m/s] |
+| $\omega$ | 角速度 [rad/s] |
 
 ## 動作確認
 
